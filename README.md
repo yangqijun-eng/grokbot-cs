@@ -1,3 +1,3 @@
 ﻿# grokbot-cs
 
-Practice repo for handing off work to a cloud agent while the local computer is off.
+本仓库用于练习 Cursor 云端代理交接工作流。
